@@ -2,13 +2,11 @@ name: "cataclysm"
 displayName: "[[]#ffc100]Cataclysm[[]]"
 author: "[[]#ffb33a]JJ[[]]"
 description: '''
-Work on this mod has been discontinued.
-
-We are moving to java.
+Or yk, my whole pc could jsut explode.
 '''
 version: "0"
 minGameVersion: "154"
 hideBrowser: false
 hidden: false
-subtitle: "see ya cataclysm." 
+subtitle: "Odyssey is delayed." 
 repo: "JJTheCold/Cataclysm-Mod"
